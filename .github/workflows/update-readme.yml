@@ -1,0 +1,31 @@
+name: Update README Feeds
+
+on:
+  schedule:
+    - cron: '0 8 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-readme:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+      - name: Update README feed sections
+        run: python .github/scripts/update_readme_feeds.py
+      - name: Commit README updates
+        run: |
+          if git diff --quiet README.md; then
+            echo "README feed sections already current."
+            exit 0
+          fi
+          git config user.name "readme-feed-bot"
+          git config user.email "readme-feed-bot@example.com"
+          git add README.md
+          git commit -m "Update README feed sections"
+          git push

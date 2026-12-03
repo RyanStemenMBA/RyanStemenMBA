@@ -1,0 +1,93 @@
+# Hi, I'm Ryan 👋
+
+📍 **Cleveland, OH** | 💼 **Building lean, operator-first software for SMBs, founders, and finance teams**
+
+![HTML](https://img.shields.io/badge/-HTML-E34F26?style=flat-square&logo=html5&logoColor=white)
+![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/-SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
+![CSS](https://img.shields.io/badge/-CSS-1572B6?style=flat-square&logo=css3&logoColor=white)
+
+> Senior Account Executive in enterprise tax technology by day, with 15 years in tax. By night I build operator-first micro SaaS tools for small businesses, solo founders, and practical teams, using the Ryan Stemen Design System. Focus areas: workflow visibility, revenue follow-up, business dashboards, and spend intelligence.
+
+🔗 **[ryanstemen.com](https://www.ryanstemen.com)** - Leadership, tax tech, and building in public.
+
+## Customer Facing Product Builds
+
+(Stealth Mode)
+
+- 🏛️ **State-Tax-Index** - Compare all 50 states plus DC on income, business, property, and sales tax.
+- 🔁 **Close-Looper** - Follow-up discipline for stalled sales conversations.
+- ⚡ **Side-Hustle-OS** - Score, rank, and audit side hustle ideas with build, hold, or kill calls.
+- 📊 **Growth-Content-Tracker** - Track engagement across social media and blogs.
+- 📡 **WiFi-Business-Hub** - One business operations dashboard for remote operators.
+- 🔎 **Micro-Acquisition-Scanner** - A lightweight review queue for small business deals.
+
+## Personal Use Product Builds
+
+(Stealth Mode)
+
+- 🚚 **Truck Pricing Analyzer** - A local dashboard for comparing used midsize truck prices near you.
+- 🔧 **Website-Mechanic** - An audit and improvement system for my own website.
+- 🎨 **Design-System** - The navy UI kit, with Inter and DM Mono, that all of these share.
+
+## What I'm Building
+
+- A portfolio of SMB operator tools, all built on one design system.
+- Personal tools for home use, open sourced so others can use them too.
+- A shared design system that ties the portfolio together.
+
+## Latest Blog Posts
+
+<!-- BLOG-POST-LIST:START -->
+- [Book Review: The Sovereign Individual by James Dale Davidson and William Rees-Mogg](https://ryanstemen.com/2026/11/28/book-review-the-sovereign-individual-by-james-dale-davidson-and-william-rees-mogg/)
+- [Book Review: Atlas Shrugged by Ayn Rand](https://ryanstemen.com/2026/11/26/book-review-atlas-shrugged-by-ayn-rand/)
+- [Study the Board. Calculate the Risk. Make Your Move.](https://ryanstemen.com/2026/11/22/study-the-board-calculate-the-risk-make-your-move/)
+- [A Blue Chip High Agency Mindset](https://ryanstemen.com/2026/10/10/a-blue-chip-high-agency-mindset/)
+- [The Winning Formula for Teams: Hire Well, Coach Often, Overcommunicate](https://ryanstemen.com/2026/10/04/the-winning-formula-for-teams-hiring-coaching-overcommunicating/)
+<!-- BLOG-POST-LIST:END -->
+
+## Ryan's Leadership Lessons
+
+[Subscribe on Substack](https://ryansleadershiplessons.substack.com) for weekly notes on leadership, career strategy, and organizational dynamics.
+
+<!-- LEADERSHIP-LESSONS-LIST:START -->
+- [The Best Leaders Eliminate Work That Shouldn’t Exist](https://ryansleadershiplessons.substack.com/p/the-best-leaders-eliminate-work-that)
+- [Years of Failure Won’t Automatically Make You Wiser](https://ryansleadershiplessons.substack.com/p/years-of-failure-wont-automatically)
+- [“No One Trained Me”](https://ryansleadershiplessons.substack.com/p/no-one-trained-me)
+- [Farming Takes More Than Country Music, Trucks, and Tractors](https://ryansleadershiplessons.substack.com/p/farming-takes-more-than-country-music)
+- [You Don’t Have to Be Atlas](https://ryansleadershiplessons.substack.com/p/you-dont-have-to-be-atlas)
+<!-- LEADERSHIP-LESSONS-LIST:END -->
+
+## Connect
+
+[![Twitter](https://img.shields.io/badge/-@RyanStemen-1DA1F2?style=flat-square&logo=twitter&logoColor=white)](https://twitter.com/RyanStemen)
+[![LinkedIn](https://img.shields.io/badge/-Ryan_Stemen-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ryanstemen)
+[![Blog](https://img.shields.io/badge/-ryanstemen.com-FF5722?style=flat-square&logo=wordpress&logoColor=white)](https://www.ryanstemen.com)
+[![Substack](https://img.shields.io/badge/-Leadership_Lessons-FF6719?style=flat-square&logo=substack&logoColor=white)](https://ryansleadershiplessons.substack.com)
+[![GitHub](https://img.shields.io/badge/-Follow-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/RyanStemenMBA)
+
+## Recognition
+
+- Award-winning Customer Success leader in enterprise tax technology.
+- Senior leader driving AI-powered tax technology adoption at enterprise scale.
+
+## Philosophy
+
+> "High agency is the only way to operate. Ship it, measure it, improve it. Don't wait for permission."
+
+<details>
+<summary>Random Facts</summary>
+
+- Run multiple AI-assisted builds at once across SaaS and content projects.
+- Former tax accountant turned enterprise SaaS revenue leader, and a human calculator.
+- Cleveland-based but building for a global audience.
+- 17-time marathon runner, same mindset: consistency over intensity.
+- Eagle Scout.
+
+</details>
+
+## GitHub Activity
+
+![GitHub Contribution Graph](https://ghchart.rshah.org/RyanStemenMBA)

@@ -1,0 +1,721 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ryan Stemen | Cleveland, OH</title>
+  <meta name="description" content="Ryan Stemen, Cleveland, OH. Building lean, operator-first software for SMBs, founders, and finance teams. 15 years in tax.">
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #172033;
+      --muted: #5e6a7d;
+      --line: #dce3ec;
+      --panel: #ffffff;
+      --wash: #f4f7fb;
+      --navy: #12345b;
+      --teal: #0e7c7b;
+      --green: #2f7d4f;
+      --gold: #b7791f;
+      --red: #b7443e;
+      --shadow: 0 18px 44px rgba(23, 32, 51, 0.12);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      color: var(--ink);
+      background: var(--wash);
+      line-height: 1.55;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
+    .shell {
+      width: min(1160px, calc(100% - 32px));
+      margin: 0 auto;
+    }
+
+    .hero {
+      color: #fff;
+      background:
+        linear-gradient(105deg, rgba(18, 52, 91, 0.98) 0%, rgba(18, 52, 91, 0.82) 48%, rgba(14, 124, 123, 0.72) 100%),
+        url("https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1800&q=80") center/cover;
+      min-height: 86vh;
+      display: flex;
+      align-items: center;
+      position: relative;
+    }
+
+    .hero::after {
+      content: "";
+      position: absolute;
+      inset: auto 0 0;
+      height: 96px;
+      background: linear-gradient(180deg, rgba(244, 247, 251, 0), var(--wash));
+      pointer-events: none;
+    }
+
+    .topbar {
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      z-index: 2;
+      padding: 22px 0;
+    }
+
+    .topbar .shell {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 18px;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 800;
+      letter-spacing: 0;
+    }
+
+    .brand-mark {
+      width: 34px;
+      height: 34px;
+      border: 1px solid rgba(255, 255, 255, 0.44);
+      display: grid;
+      place-items: center;
+      background: rgba(255, 255, 255, 0.12);
+    }
+
+    .nav {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      color: rgba(255, 255, 255, 0.82);
+      font-size: 14px;
+      font-weight: 700;
+    }
+
+    .hero-grid {
+      position: relative;
+      z-index: 1;
+      display: grid;
+      grid-template-columns: minmax(0, 1.08fr) minmax(300px, 0.72fr);
+      gap: 46px;
+      align-items: end;
+      padding: 112px 0 104px;
+    }
+
+    .eyebrow {
+      margin: 0 0 14px;
+      color: #9ee4de;
+      font-size: 13px;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: clamp(44px, 7vw, 78px);
+      line-height: 0.96;
+      letter-spacing: 0;
+      max-width: 850px;
+    }
+
+    .hero-copy {
+      margin: 24px 0 0;
+      max-width: 720px;
+      color: rgba(255, 255, 255, 0.86);
+      font-size: 19px;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 30px;
+    }
+
+    .button {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 44px;
+      padding: 0 17px;
+      border: 1px solid transparent;
+      font-weight: 800;
+      font-size: 14px;
+    }
+
+    .button.primary {
+      background: #fff;
+      color: var(--navy);
+    }
+
+    .button.secondary {
+      border-color: rgba(255, 255, 255, 0.45);
+      color: #fff;
+      background: rgba(255, 255, 255, 0.08);
+    }
+
+    .signal-panel {
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      background: rgba(255, 255, 255, 0.1);
+      box-shadow: var(--shadow);
+      backdrop-filter: blur(12px);
+      padding: 22px;
+    }
+
+    .signal-panel h2 {
+      margin: 0 0 16px;
+      color: #fff;
+      font-size: 18px;
+    }
+
+    .signal-list {
+      display: grid;
+      gap: 13px;
+    }
+
+    .signal {
+      display: flex;
+      justify-content: space-between;
+      gap: 18px;
+      padding-bottom: 12px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.18);
+      color: rgba(255, 255, 255, 0.78);
+      font-size: 14px;
+    }
+
+    .signal:last-child {
+      border-bottom: 0;
+      padding-bottom: 0;
+    }
+
+    .signal strong {
+      color: #fff;
+      display: block;
+    }
+
+    main {
+      padding: 34px 0 52px;
+    }
+
+    .metrics {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 14px;
+      margin-top: -58px;
+      position: relative;
+      z-index: 2;
+    }
+
+    .metric {
+      background: var(--panel);
+      border: 1px solid var(--line);
+      padding: 20px;
+      box-shadow: var(--shadow);
+    }
+
+    .metric strong {
+      display: block;
+      font-size: 30px;
+      line-height: 1;
+      color: var(--navy);
+      margin-bottom: 8px;
+    }
+
+    .metric span {
+      color: var(--muted);
+      font-size: 13px;
+      font-weight: 700;
+    }
+
+    .section {
+      margin-top: 42px;
+    }
+
+    .section-head {
+      display: flex;
+      justify-content: space-between;
+      gap: 22px;
+      align-items: end;
+      margin-bottom: 18px;
+    }
+
+    .section h2 {
+      margin: 0;
+      font-size: 28px;
+      letter-spacing: 0;
+    }
+
+    .section p {
+      margin: 6px 0 0;
+      color: var(--muted);
+      max-width: 720px;
+    }
+
+    .filters {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      justify-content: flex-end;
+    }
+
+    .filter {
+      min-height: 36px;
+      border: 1px solid var(--line);
+      background: var(--panel);
+      color: var(--muted);
+      padding: 0 12px;
+      cursor: pointer;
+      font-weight: 800;
+      font-size: 13px;
+    }
+
+    .filter[aria-pressed="true"] {
+      background: var(--navy);
+      border-color: var(--navy);
+      color: #fff;
+    }
+
+    .project-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 14px;
+    }
+
+    .project {
+      min-height: 236px;
+      display: flex;
+      flex-direction: column;
+      background: var(--panel);
+      border: 1px solid var(--line);
+      padding: 20px;
+      border-top: 5px solid var(--navy);
+    }
+
+    .project[data-track="customer"] {
+      border-top-color: var(--teal);
+    }
+
+    .project[data-track="personal"] {
+      border-top-color: var(--green);
+    }
+
+    .project[data-track="operating"] {
+      border-top-color: var(--gold);
+    }
+
+    .project h3 {
+      margin: 0 0 8px;
+      font-size: 20px;
+    }
+
+    .project p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 7px;
+      margin-top: 18px;
+    }
+
+    .tag {
+      display: inline-flex;
+      align-items: center;
+      min-height: 26px;
+      border: 1px solid var(--line);
+      padding: 0 8px;
+      color: #445164;
+      background: #f8fafc;
+      font-size: 12px;
+      font-weight: 800;
+    }
+
+    .project-link {
+      margin-top: auto;
+      padding-top: 22px;
+      color: var(--navy);
+      font-weight: 900;
+      font-size: 14px;
+    }
+
+    .two-column {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(300px, 0.72fr);
+      gap: 14px;
+    }
+
+    .panel {
+      background: var(--panel);
+      border: 1px solid var(--line);
+      padding: 22px;
+    }
+
+    .panel h3 {
+      margin: 0 0 12px;
+      font-size: 19px;
+    }
+
+    .link-list {
+      display: grid;
+      gap: 10px;
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    .link-list a {
+      display: flex;
+      justify-content: space-between;
+      gap: 18px;
+      padding: 12px 0;
+      border-bottom: 1px solid var(--line);
+      color: var(--ink);
+      font-weight: 800;
+    }
+
+    .link-list li:last-child a {
+      border-bottom: 0;
+    }
+
+    .link-list span {
+      color: var(--muted);
+      font-weight: 700;
+      font-size: 13px;
+      white-space: nowrap;
+    }
+
+    .footer-card {
+      margin: 46px 0 18px;
+      color: #fff;
+      background: #172033;
+      border: 1px solid #27364e;
+      padding: 24px;
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) auto;
+      gap: 18px;
+      align-items: center;
+    }
+
+    .footer-card p {
+      margin: 6px 0 0;
+      color: rgba(255, 255, 255, 0.74);
+    }
+
+    .pill {
+      display: inline-flex;
+      min-height: 30px;
+      align-items: center;
+      border: 1px solid rgba(255, 255, 255, 0.24);
+      padding: 0 10px;
+      color: #b9eee7;
+      font-size: 12px;
+      font-weight: 900;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+    }
+
+    .badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 22px;
+    }
+
+    .badges img {
+      height: 20px;
+    }
+
+    .plain-list {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+      display: grid;
+      gap: 10px;
+    }
+
+    .plain-list li {
+      background: var(--panel);
+      border: 1px solid var(--line);
+      padding: 14px 16px;
+    }
+
+    .group {
+      margin-top: 22px;
+    }
+
+    .group h3 {
+      margin: 0 0 10px;
+      font-size: 18px;
+    }
+
+    @media (max-width: 920px) {
+      .hero-grid,
+      .two-column,
+      .footer-card {
+        grid-template-columns: 1fr;
+      }
+
+      .metrics,
+      .project-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      .section-head {
+        display: block;
+      }
+
+      .filters {
+        margin-top: 16px;
+        justify-content: flex-start;
+      }
+    }
+
+    @media (max-width: 640px) {
+      .shell {
+        width: min(100% - 22px, 1160px);
+      }
+
+      .hero {
+        min-height: auto;
+      }
+
+      .topbar {
+        position: static;
+        background: var(--navy);
+      }
+
+      .topbar .shell,
+      .nav {
+        align-items: flex-start;
+        flex-direction: column;
+      }
+
+      .hero-grid {
+        padding: 48px 0 92px;
+      }
+
+      .hero-copy {
+        font-size: 17px;
+      }
+
+      .metrics,
+      .project-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .metrics {
+        margin-top: -42px;
+      }
+
+      .project {
+        min-height: auto;
+      }
+
+      .link-list a,
+      .signal {
+        display: block;
+      }
+
+      .link-list span {
+        display: block;
+        margin-top: 3px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <div class="topbar">
+      <div class="shell">
+        <a class="brand" href="#top" aria-label="Ryan Stemen home">
+          <span class="brand-mark">RS</span>
+          <span>Ryan Stemen</span>
+        </a>
+        <nav class="nav" aria-label="Primary navigation">
+          <a href="#customer">Customer builds</a>
+          <a href="#personal">Personal builds</a>
+          <a href="#writing">Writing</a>
+          <a href="#connect">Connect</a>
+        </nav>
+      </div>
+    </div>
+
+    <div class="shell hero-grid" id="top">
+      <div>
+        <p class="eyebrow">Hi, I'm Ryan</p>
+        <h1>Ryan Stemen</h1>
+        <p class="hero-copy"><strong>Cleveland, OH | Building lean, operator-first software for SMBs, founders, and finance teams</strong></p>
+        <div class="badges" aria-label="Skills">
+          <img alt="HTML" src="https://img.shields.io/badge/-HTML-E34F26?style=flat-square&logo=html5&logoColor=white">
+          <img alt="JavaScript" src="https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black">
+          <img alt="TypeScript" src="https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white">
+          <img alt="Python" src="https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white">
+          <img alt="SQL" src="https://img.shields.io/badge/-SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white">
+          <img alt="CSS" src="https://img.shields.io/badge/-CSS-1572B6?style=flat-square&logo=css3&logoColor=white">
+        </div>
+        <p class="hero-copy">Senior Account Executive in enterprise tax technology by day, with 15 years in tax. By night I build operator-first micro SaaS tools for small businesses, solo founders, and practical teams, using the Ryan Stemen Design System. Focus areas: workflow visibility, revenue follow-up, business dashboards, and spend intelligence.</p>
+        <div class="hero-actions" aria-label="Profile links">
+          <a class="button primary" href="https://www.ryanstemen.com">ryanstemen.com</a>
+        </div>
+        <p class="hero-copy">Leadership, tax tech, and building in public.</p>
+      </div>
+
+      <aside class="signal-panel" aria-label="Random facts">
+        <h2>Random facts</h2>
+        <div class="signal-list">
+          <div class="signal">
+            <div><strong>Former tax accountant</strong>Turned enterprise SaaS revenue leader, and a human calculator.</div>
+          </div>
+          <div class="signal">
+            <div><strong>17-time marathon runner</strong>Same mindset: consistency over intensity.</div>
+          </div>
+          <div class="signal">
+            <div><strong>Eagle Scout</strong>Cleveland-based, building for a global audience.</div>
+          </div>
+        </div>
+      </aside>
+    </div>
+  </header>
+
+  <main>
+    <div class="shell">
+      <section class="section" id="customer">
+        <div class="section-head">
+          <div>
+            <h2>Customer Facing Product Builds</h2>
+            <p>(Stealth Mode)</p>
+          </div>
+        </div>
+        <ul class="plain-list">
+          <li><strong>State-Tax-Index</strong> - Compare all 50 states plus DC on income, business, property, and sales tax.</li>
+          <li><strong>Close-Looper</strong> - Follow-up discipline for stalled sales conversations.</li>
+          <li><strong>Side-Hustle-OS</strong> - Score, rank, and audit side hustle ideas with build, hold, or kill calls.</li>
+          <li><strong>Growth-Content-Tracker</strong> - Track engagement across social media and blogs.</li>
+          <li><strong>WiFi-Business-Hub</strong> - One business operations dashboard for remote operators.</li>
+          <li><strong>Micro-Acquisition-Scanner</strong> - A lightweight review queue for small business deals.</li>
+        </ul>
+      </section>
+
+      <section class="section" id="personal">
+        <div class="section-head">
+          <div>
+            <h2>Personal Use Product Builds</h2>
+            <p>(Stealth Mode)</p>
+          </div>
+        </div>
+        <ul class="plain-list">
+          <li><strong>Truck Pricing Analyzer</strong> - A local dashboard for comparing used midsize truck prices near you.</li>
+          <li><strong>Website-Mechanic</strong> - An audit and improvement system for my own website.</li>
+          <li><strong>Design-System</strong> - The navy UI kit, with Inter and DM Mono, that all of these share.</li>
+        </ul>
+      </section>
+
+      <section class="section" id="building">
+        <div class="section-head">
+          <div>
+            <h2>What I'm Building</h2>
+          </div>
+        </div>
+        <ul class="plain-list">
+          <li>A portfolio of SMB operator tools, all built on one design system.</li>
+          <li>Personal tools for home use, open sourced so others can use them too.</li>
+          <li>A shared design system that ties the portfolio together.</li>
+        </ul>
+      </section>
+
+      <section class="section two-column" id="writing">
+        <div class="panel">
+          <h3>Latest Blog Posts</h3>
+          <ul class="link-list">
+            <li><a href="https://ryanstemen.com/2026/11/28/book-review-the-sovereign-individual-by-james-dale-davidson-and-william-rees-mogg/">Book Review: The Sovereign Individual by James Dale Davidson and William Rees-Mogg <span>ryanstemen.com</span></a></li>
+            <li><a href="https://ryanstemen.com/2026/11/26/book-review-atlas-shrugged-by-ayn-rand/">Book Review: Atlas Shrugged by Ayn Rand <span>ryanstemen.com</span></a></li>
+            <li><a href="https://ryanstemen.com/2026/11/22/study-the-board-calculate-the-risk-make-your-move/">Study the Board. Calculate the Risk. Make Your Move. <span>ryanstemen.com</span></a></li>
+            <li><a href="https://ryanstemen.com/2026/10/10/a-blue-chip-high-agency-mindset/">A Blue Chip High Agency Mindset <span>ryanstemen.com</span></a></li>
+            <li><a href="https://ryanstemen.com/2026/10/04/the-winning-formula-for-teams-hiring-coaching-overcommunicating/">The Winning Formula for Teams: Hire Well, Coach Often, Overcommunicate <span>ryanstemen.com</span></a></li>
+          </ul>
+        </div>
+        <div class="panel">
+          <h3>Ryan's Leadership Lessons</h3>
+          <p><a href="https://ryansleadershiplessons.substack.com">Subscribe on Substack</a> for weekly notes on leadership, career strategy, and organizational dynamics.</p>
+          <ul class="link-list">
+            <li><a href="https://ryansleadershiplessons.substack.com/p/the-best-leaders-eliminate-work-that">The Best Leaders Eliminate Work That Shouldn’t Exist <span>Substack</span></a></li>
+            <li><a href="https://ryansleadershiplessons.substack.com/p/years-of-failure-wont-automatically">Years of Failure Won’t Automatically Make You Wiser <span>Substack</span></a></li>
+            <li><a href="https://ryansleadershiplessons.substack.com/p/no-one-trained-me">“No One Trained Me” <span>Substack</span></a></li>
+            <li><a href="https://ryansleadershiplessons.substack.com/p/farming-takes-more-than-country-music">Farming Takes More Than Country Music, Trucks, and Tractors <span>Substack</span></a></li>
+            <li><a href="https://ryansleadershiplessons.substack.com/p/you-dont-have-to-be-atlas">You Don’t Have to Be Atlas <span>Substack</span></a></li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="section two-column" id="connect">
+        <div class="panel">
+          <h3>Recognition</h3>
+          <ul class="plain-list">
+            <li>Award-winning Customer Success leader in enterprise tax technology.</li>
+            <li>Senior leader driving AI-powered tax technology adoption at enterprise scale.</li>
+          </ul>
+          <h3>Philosophy</h3>
+          <p>High agency is the only way to operate. Ship it, measure it, improve it. Don't wait for permission.</p>
+        </div>
+        <div class="panel">
+          <h3>Connect</h3>
+          <ul class="link-list">
+            <li><a href="https://twitter.com/RyanStemen">X <span>@RyanStemen</span></a></li>
+            <li><a href="https://www.linkedin.com/in/ryanstemen">LinkedIn <span>Ryan Stemen</span></a></li>
+            <li><a href="https://www.ryanstemen.com">Blog <span>ryanstemen.com</span></a></li>
+            <li><a href="https://ryansleadershiplessons.substack.com">Leadership Lessons <span>Substack</span></a></li>
+            <li><a href="https://github.com/RyanStemenMBA">GitHub <span>Follow</span></a></li>
+          </ul>
+          <h3>Random Facts</h3>
+          <ul class="plain-list">
+            <li>Run multiple AI-assisted builds at once across SaaS and content projects.</li>
+            <li>Former tax accountant turned enterprise SaaS revenue leader, and a human calculator.</li>
+            <li>Cleveland-based but building for a global audience.</li>
+            <li>17-time marathon runner, same mindset: consistency over intensity.</li>
+            <li>Eagle Scout.</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="section" id="activity">
+        <div class="section-head">
+          <div>
+            <h2>GitHub Activity</h2>
+          </div>
+        </div>
+        <img alt="GitHub Contribution Graph" src="https://ghchart.rshah.org/RyanStemenMBA">
+      </section>
+
+      <footer class="footer-card">
+        <div>
+          <span class="pill">Cleveland, OH</span>
+          <p><strong>Ryan Stemen.</strong> Building lean, operator-first software for SMBs, founders, and finance teams.</p>
+        </div>
+        <a class="button secondary" href="#top">Back to top</a>
+      </footer>
+    </div>
+  </main>
+</body>
+</html>
