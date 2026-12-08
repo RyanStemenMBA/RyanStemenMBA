@@ -53,11 +53,11 @@
 [Subscribe on Substack](https://ryansleadershiplessons.substack.com) for weekly notes on leadership, career strategy, and organizational dynamics.
 
 <!-- LEADERSHIP-LESSONS-LIST:START -->
-- [The Best Leaders Eliminate Work That Shouldn’t Exist](https://ryansleadershiplessons.substack.com/p/the-best-leaders-eliminate-work-that)
-- [Years of Failure Won’t Automatically Make You Wiser](https://ryansleadershiplessons.substack.com/p/years-of-failure-wont-automatically)
-- [“No One Trained Me”](https://ryansleadershiplessons.substack.com/p/no-one-trained-me)
-- [Farming Takes More Than Country Music, Trucks, and Tractors](https://ryansleadershiplessons.substack.com/p/farming-takes-more-than-country-music)
-- [You Don’t Have to Be Atlas](https://ryansleadershiplessons.substack.com/p/you-dont-have-to-be-atlas)
+- [Your Team’s Reputation Travels Through You](https://ryansleadershiplessons.substack.com/p/your-teams-reputation-travels-through)
+- [The Real Interview Begins After You’re Hired](https://ryansleadershiplessons.substack.com/p/the-real-interview-begins-after-youre)
+- [The Interview Is a Two-Sided Sales Pitch](https://ryansleadershiplessons.substack.com/p/the-interview-is-a-two-sided-sales)
+- [Ryan's Leadership Lessons | Episode 14 - The Friction Audit](https://ryansleadershiplessons.substack.com/p/episode-14-the-friction-audit)
+- [What Auto Mechanics Taught Me About Customer Loyalty](https://ryansleadershiplessons.substack.com/p/what-auto-mechanics-taught-me-about)
 <!-- LEADERSHIP-LESSONS-LIST:END -->
 
 ## Connect
