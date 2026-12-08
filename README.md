@@ -15,7 +15,7 @@
 
 ## Customer Facing Product Builds
 
-(Stealth Mode)
+(WIP)
 
 - 🏛️ **State-Tax-Index** - Compare all 50 states plus DC on income, business, property, and sales tax.
 - 🔁 **Close-Looper** - Follow-up discipline for stalled sales conversations.
@@ -26,7 +26,7 @@
 
 ## Personal Use Product Builds
 
-(Stealth Mode)
+(WIP)
 
 - 🚚 **Truck Pricing Analyzer** - A local dashboard for comparing used midsize truck prices near you.
 - 🔧 **Website-Mechanic** - An audit and improvement system for my own website.
