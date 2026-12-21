@@ -53,11 +53,11 @@
 [Subscribe on Substack](https://ryansleadershiplessons.substack.com) for weekly notes on leadership, career strategy, and organizational dynamics.
 
 <!-- LEADERSHIP-LESSONS-LIST:START -->
+- [Audit Your Outcomes Before January 1st](https://ryansleadershiplessons.substack.com/p/review-your-year-before-you-set-goals)
 - [When a Square Peg Meets a Round Hole](https://ryansleadershiplessons.substack.com/p/when-a-square-peg-meets-a-round-hole)
 - [Your Team’s Reputation Travels Through You](https://ryansleadershiplessons.substack.com/p/your-teams-reputation-travels-through)
 - [The Real Interview Begins After You’re Hired](https://ryansleadershiplessons.substack.com/p/the-real-interview-begins-after-youre)
 - [The Interview Is a Two-Sided Sales Pitch](https://ryansleadershiplessons.substack.com/p/the-interview-is-a-two-sided-sales)
-- [Ryan's Leadership Lessons | Episode 14 - The Friction Audit](https://ryansleadershiplessons.substack.com/p/episode-14-the-friction-audit)
 <!-- LEADERSHIP-LESSONS-LIST:END -->
 
 ## Connect
