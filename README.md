@@ -11,7 +11,7 @@
 
 > Senior Account Executive in enterprise tax technology by day, with 15 years in tax. By night I build operator-first micro SaaS tools for small businesses, solo founders, and practical teams, using the Ryan Stemen Design System. Focus areas: workflow visibility, revenue follow-up, business dashboards, and spend intelligence.
 
-🔗 **[ryanstemen.com](https://www.ryanstemen.com)** - Leadership, tax tech, and building in public.
+🔗 **[Ryan's Leadership Lessons on Substack](https://ryansleadershiplessons.substack.com/?utm_source=github&utm_medium=readme&utm_campaign=profile&utm_content=github-readme-intro)** and **[ryanstemen.com](https://ryanstemen.com/)** for free career guides.
 
 ## Customer Facing Product Builds
 
@@ -50,7 +50,7 @@
 
 ## Ryan's Leadership Lessons
 
-[Subscribe on Substack](https://ryansleadershiplessons.substack.com) for weekly notes on leadership, career strategy, and organizational dynamics.
+[Subscribe on Substack](https://ryansleadershiplessons.substack.com/?utm_source=github&utm_medium=readme&utm_campaign=profile&utm_content=github-readme-subscribe) for weekly notes on leadership, career strategy, and organizational dynamics.
 
 <!-- LEADERSHIP-LESSONS-LIST:START -->
 - [What George Bailey, It's a Wonderful Life, and 1930s Banking Taught Me About Networking](https://ryansleadershiplessons.substack.com/p/what-george-bailey-its-a-wonderful)
@@ -62,16 +62,16 @@
 
 ## Connect
 
-[![Twitter](https://img.shields.io/badge/-@RyanStemen-1DA1F2?style=flat-square&logo=twitter&logoColor=white)](https://twitter.com/RyanStemen)
+[![Substack](https://img.shields.io/badge/-Leadership_Lessons-FF6719?style=flat-square&logo=substack&logoColor=white)](https://ryansleadershiplessons.substack.com/?utm_source=github&utm_medium=readme&utm_campaign=profile&utm_content=github-readme-connect)
+[![X](https://img.shields.io/badge/-@RyanStemen-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/RyanStemen)
 [![LinkedIn](https://img.shields.io/badge/-Ryan_Stemen-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ryanstemen)
 [![Blog](https://img.shields.io/badge/-ryanstemen.com-FF5722?style=flat-square&logo=wordpress&logoColor=white)](https://www.ryanstemen.com)
-[![Substack](https://img.shields.io/badge/-Leadership_Lessons-FF6719?style=flat-square&logo=substack&logoColor=white)](https://ryansleadershiplessons.substack.com)
 [![GitHub](https://img.shields.io/badge/-Follow-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/RyanStemenMBA)
 
 ## Recognition
 
-- Award-winning Customer Success leader in enterprise tax technology.
-- Senior leader driving AI-powered tax technology adoption at enterprise scale.
+- Enterprise tax technology professional with 15 years in tax.
+- Writes Ryan's Leadership Lessons on Substack: [subscribe here](https://ryansleadershiplessons.substack.com/?utm_source=github&utm_medium=readme&utm_campaign=profile&utm_content=github-readme-recognition).
 
 ## Philosophy
 
